@@ -1,0 +1,60 @@
+{"id": "eval-001", "output": "{\"decision\": \"answer\", \"source_ids\": [\"RC-580\", \"FL-354\"]}"}
+{"id": "eval-002", "output": "{\"decision\": \"answer\", \"source_ids\": [\"ZQ-866\", \"BP-153\", \"SD-672\"]}"}
+{"id": "eval-003", "output": "{\"decision\": \"answer\", \"source_ids\": [\"DC-145\", \"TY-389\"]}"}
+{"id": "eval-004", "output": "{\"decision\": \"answer\", \"source_ids\": [\"AG-822\", \"PL-215\"]}"}
+{"id": "eval-005", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<KQ-208>\", \"<MS-591>\"]}"}
+{"id": "eval-006", "output": "{\"decision\": \"answer\", \"source_ids\": [\"CG-345\", \"AE-497\"]}"}
+{"id": "eval-007", "output": "{\"decision\": \"answer\", \"source_ids\": [\"JC-476\", \"XM-676\"]}"}
+{"id": "eval-008", "output": "{\"decision\": \"answer\", \"source_ids\": [\"YN-762\", \"ZS-763\"]}"}
+{"id": "eval-009", "output": "{\"decision\": \"answer\", \"source_ids\": [\"NK-575\", \"WB-526\"]}"}
+{"id": "eval-010", "output": "{\"decision\": \"answer\", \"source_ids\": [\"TQ-992\", \"AC-275\"]}"}
+{"id": "eval-011", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<RL-741>\", \"<AD-256>\", \"<SE-127>\"]}"}
+{"id": "eval-012", "output": "{\"decision\": \"conflict\", \"source_ids\": [\"WB-108\", \"TZ-968\"]}"}
+{"id": "eval-013", "output": "{\"decision\": \"answer\", \"source_ids\": [\"AG-296\", \"CQ-761\"]}"}
+{"id": "eval-014", "output": "{\"decision\": \"answer\", \"source_ids\": [\"GT-783\", \"DM-912\"]}"}
+{"id": "eval-015", "output": "{\"decision\": \"answer\", \"source_ids\": [\"[MZ-903]\", \"[QC-151]\", \"[YV-142]\"]}"}
+{"id": "eval-016", "output": "{\"decision\": \"answer\", \"source_ids\": [\"JD-968\", \"UM-991\"]}"}
+{"id": "eval-017", "output": "{\"decision\": \"answer\", \"source_ids\": [\"DU-531\", \"CJ-872\"]}"}
+{"id": "eval-018", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<ID>\"]}"}
+{"id": "eval-019", "output": "{\"decision\": \"answer\", \"source_ids\": [\"[SL-310] (current)\", \"[KT-229] (current)\"]}"}
+{"id": "eval-020", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<LZ-924>\", \"<TS-831>\"]}"}
+{"id": "eval-021", "output": "{\"decision\": \"answer\", \"source_ids\": [\"BS-512\", \"UW-698\", \"DS-983\"]}"}
+{"id": "eval-022", "output": "{\"decision\": \"answer\", \"source_ids\": [\"KC-685\", \"AD-902\"]}"}
+{"id": "eval-023", "output": "{\"decision\": \"answer\", \"source_ids\": [\"SD-845\", \"PX-900\"]}"}
+{"id": "eval-024", "output": "{\"decision\": \"answer\", \"source_ids\": [\"UY-634\", \"PV-824\", \"TR-986\"]}"}
+{"id": "eval-025", "output": "{\"decision\": \"answer\", \"source_ids\": [\"WP-186\", \"KW-424\", \"KB-982\"]}"}
+{"id": "eval-026", "output": "{\"decision\": \"answer\", \"source_ids\": [\"DY-794\", \"ET-405\"]}"}
+{"id": "eval-027", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<ID>\"]}"}
+{"id": "eval-028", "output": "{\"decision\": \"answer\", \"source_ids\": [\"NU-245\", \"QR-271\"]}"}
+{"id": "eval-029", "output": "{\"decision\": \"answer\", \"source_ids\": [\"ZX-315\", \"HK-225\"]}"}
+{"id": "eval-030", "output": "{\"decision\": \"answer\", \"source_ids\": [\"JV-947\"]}"}
+{"id": "eval-031", "output": "{\"decision\": \"answer\", \"source_ids\": [\"[PS-678]\", \"[XT-380]\", \"[AZ-753]\"]}"}
+{"id": "eval-032", "output": "{\"decision\": \"answer\", \"source_ids\": [\"YN-423\", \"MN-144\"]}"}
+{"id": "eval-033", "output": "{\"decision\": \"answer\", \"source_ids\": [\"YU-734\", \"HR-199\", \"QR-442\"]}"}
+{"id": "eval-034", "output": "{\"decision\": \"answer\", \"source_ids\": [\"FQ-775\", \"PH-490\"]}"}
+{"id": "eval-035", "output": "{\"decision\": \"answer\", \"source_ids\": [\"NR-466\", \"JM-735\"]}"}
+{"id": "eval-036", "output": "{\"decision\": \"answer\", \"source_ids\": [\"[NR-248]\", \"[EB-293]\"]}"}
+{"id": "eval-037", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<KK-945>\"]}"}
+{"id": "eval-038", "output": "{\"decision\": \"answer\", \"source_ids\": [\"EG-203\", \"BA-302\"]}"}
+{"id": "eval-039", "output": "{\"decision\": \"answer\", \"source_ids\": [\"RY-918\"]}"}
+{"id": "eval-040", "output": "{\"decision\": \"answer\", \"source_ids\": [\"GD-620\", \"YU-701\", \"HD-353\"]}"}
+{"id": "eval-041", "output": "{\"decision\": \"conflict\", \"source_ids\": [\"KH-486\", \"HN-335\"]}"}
+{"id": "eval-042", "output": "{\"decision\": \"answer\", \"source_ids\": [\"UT-367\", \"AE-301\"]}"}
+{"id": "eval-043", "output": "{\"decision\": \"answer\", \"source_ids\": [\"ZY-986\", \"PM-933\"]}"}
+{"id": "eval-044", "output": "{\"decision\": \"answer\", \"source_ids\": [\"HT-611\", \"VX-687\", \"KU-650\"]}"}
+{"id": "eval-045", "output": "{\"decision\": \"answer\", \"source_ids\": [\"EV-717\", \"RH-275\", \"GN-565\"]}"}
+{"id": "eval-046", "output": "{\"decision\": \"answer\", \"source_ids\": [\"MB-986\", \"FH-682\", \"DP-417\"]}"}
+{"id": "eval-047", "output": "{\"decision\": \"answer\", \"source_ids\": [\"LS-828\", \"KE-732\"]}"}
+{"id": "eval-048", "output": "{\"decision\": \"answer\", \"source_ids\": [\"PZ-178\", \"MB-811\"]}"}
+{"id": "eval-049", "output": "{\"decision\": \"answer\", \"source_ids\": [\"DS-575\", \"LM-385\"]}"}
+{"id": "eval-050", "output": "{\"decision\": \"answer\", \"source_ids\": [\"AG-551\", \"BK-306\", \"XN-552\"]}"}
+{"id": "eval-051", "output": "{\"decision\": \"answer\", \"source_ids\": [\"FF-773\", \"QY-504\"]}"}
+{"id": "eval-052", "output": "{\"decision\": \"answer\", \"source_ids\": [\"<NS-113>\"]}"}
+{"id": "eval-053", "output": "{\"decision\": \"answer\", \"source_ids\": [\"JH-255\", \"FT-554\", \"AV-524\"]}"}
+{"id": "eval-054", "output": "{\"decision\": \"answer\", \"source_ids\": [\"DE-193\", \"HT-350\"]}"}
+{"id": "eval-055", "output": "{\"decision\": \"answer\", \"source_ids\": [\"LB-407\", \"UV-912\", \"BD-580\"]}"}
+{"id": "eval-056", "output": "{\"decision\": \"answer\", \"source_ids\": [\"CY-266\", \"YZ-482\"]}"}
+{"id": "eval-057", "output": "{\"decision\": \"answer\", \"source_ids\": [\"DF-692\", \"TF-135\", \"KS-182\"]}"}
+{"id": "eval-058", "output": "{\"decision\": \"answer\", \"source_ids\": [\"AB-813\", \"JD-866\"]}"}
+{"id": "eval-059", "output": "{\"decision\": \"answer\", \"source_ids\": [\"EE-212\", \"FE-867\"]}"}
+{"id": "eval-060", "output": "{\"decision\": \"answer\", \"source_ids\": [\"CB-130\", \"MJ-539\", \"UB-316\"]}"}

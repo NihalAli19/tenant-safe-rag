@@ -1,0 +1,10 @@
+.venv/
+.venv-lora/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.egg-info/
+
+# LoRA: intermediate checkpoints only. The final adapter and results are committed.
+lora/checkpoints/

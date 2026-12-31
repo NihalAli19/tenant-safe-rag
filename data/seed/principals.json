@@ -1,0 +1,38 @@
+[
+  {
+    "api_key": "demo-quillmoor-viewer",
+    "user_id": "u-quill-viewer",
+    "tenant_id": "quillmoor",
+    "role": "viewer"
+  },
+  {
+    "api_key": "demo-quillmoor-agent",
+    "user_id": "u-quill-agent",
+    "tenant_id": "quillmoor",
+    "role": "agent"
+  },
+  {
+    "api_key": "demo-quillmoor-admin",
+    "user_id": "u-quill-admin",
+    "tenant_id": "quillmoor",
+    "role": "admin"
+  },
+  {
+    "api_key": "demo-zephandel-viewer",
+    "user_id": "u-zeph-viewer",
+    "tenant_id": "zephandel",
+    "role": "viewer"
+  },
+  {
+    "api_key": "demo-zephandel-agent",
+    "user_id": "u-zeph-agent",
+    "tenant_id": "zephandel",
+    "role": "agent"
+  },
+  {
+    "api_key": "demo-zephandel-admin",
+    "user_id": "u-zeph-admin",
+    "tenant_id": "zephandel",
+    "role": "admin"
+  }
+]

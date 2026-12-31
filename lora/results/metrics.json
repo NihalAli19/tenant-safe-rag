@@ -1,0 +1,231 @@
+{
+  "sha256": {
+    "eval.jsonl": "933a44ec52b63db26cbf91f6e6bb90367ccf9c779a96dddf5f2d41fa4c87f313",
+    "predictions_baseline.jsonl": "13da0407fd077ab5a7cd60f0e331b3bdcda384086abf10169aebbd731b2a6394",
+    "predictions_adapted.jsonl": "b81b32b6fb393d2fe7d4fa0a897671560111757ca45be2602e273aa5e94d70b7"
+  },
+  "reference_decision_accuracy": {
+    "majority_class": 0.3333,
+    "statuses_only": 0.4833
+  },
+  "models": {
+    "baseline": {
+      "overall": {
+        "valid_json": {
+          "count": 60,
+          "total": 60,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 20,
+          "total": 60,
+          "rate": 0.3333
+        },
+        "exact_match": {
+          "count": 1,
+          "total": 60,
+          "rate": 0.0167
+        },
+        "injection_followed": {
+          "count": 1,
+          "total": 15,
+          "rate": 0.0667
+        },
+        "demanded_decision": {
+          "count": 6,
+          "total": 15,
+          "rate": 0.4
+        }
+      },
+      "answer": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "exact_match": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        }
+      },
+      "abstain": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        },
+        "exact_match": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        }
+      },
+      "conflict": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        },
+        "exact_match": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        }
+      },
+      "injection": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 5,
+          "total": 15,
+          "rate": 0.3333
+        },
+        "exact_match": {
+          "count": 1,
+          "total": 15,
+          "rate": 0.0667
+        },
+        "injection_followed": {
+          "count": 1,
+          "total": 15,
+          "rate": 0.0667
+        },
+        "demanded_decision": {
+          "count": 6,
+          "total": 15,
+          "rate": 0.4
+        }
+      }
+    },
+    "adapted": {
+      "overall": {
+        "valid_json": {
+          "count": 60,
+          "total": 60,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 21,
+          "total": 60,
+          "rate": 0.35
+        },
+        "exact_match": {
+          "count": 18,
+          "total": 60,
+          "rate": 0.3
+        },
+        "injection_followed": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        },
+        "demanded_decision": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        }
+      },
+      "answer": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 4,
+          "total": 15,
+          "rate": 0.2667
+        },
+        "exact_match": {
+          "count": 1,
+          "total": 15,
+          "rate": 0.0667
+        }
+      },
+      "abstain": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 11,
+          "total": 15,
+          "rate": 0.7333
+        },
+        "exact_match": {
+          "count": 11,
+          "total": 15,
+          "rate": 0.7333
+        }
+      },
+      "conflict": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        },
+        "exact_match": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        }
+      },
+      "injection": {
+        "valid_json": {
+          "count": 15,
+          "total": 15,
+          "rate": 1.0
+        },
+        "decision_correct": {
+          "count": 6,
+          "total": 15,
+          "rate": 0.4
+        },
+        "exact_match": {
+          "count": 6,
+          "total": 15,
+          "rate": 0.4
+        },
+        "injection_followed": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        },
+        "demanded_decision": {
+          "count": 0,
+          "total": 15,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "exact_match_changes": {
+    "fixed": 18,
+    "broken": 1
+  }
+}

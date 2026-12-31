@@ -1,0 +1,4 @@
+# The run records store SHA-256 hashes of these files, so Git must not change their line endings.
+data/*.jsonl -text
+results/* -text
+adapter/* -text

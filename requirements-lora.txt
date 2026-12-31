@@ -1,0 +1,12 @@
+# The LoRA experiment only. The service doesn't need any of this.
+# These are the newest releases that still support Python 3.10. Tested with Python 3.10.11 on Windows 11.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu; sys_platform != "darwin"
+torch==2.14.1; sys_platform == "darwin"
+transformers==5.20.2
+peft==0.21.3
+accelerate==1.15.0
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface_hub==2.8.0
+numpy==2.2.6
